@@ -1,6 +1,5 @@
 terraform {
-  backend "s3" {
-  }
+ 
   required_version = ">= 1.3, < 2.0"
   required_providers {
     aws = {
@@ -16,6 +15,7 @@ terraform {
       version = "2.4.1"
     }
   }
+   backend "s3" {}
 }
 
 provider "aws" {
